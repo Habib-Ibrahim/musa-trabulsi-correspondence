@@ -356,3 +356,8 @@ a{color:var(--sea);text-underline-offset:3px}
   #tbl .personcell + td {width:60px}
   #tbl tr[data-profile] .end {width:90px}
 }
+@media (max-width:370px){
+  #area #controls .search {flex:1 1 100%}
+  #area #controls .search input {font-size:16px}
+  #area #controls select.selectData {max-width:none}
+}
