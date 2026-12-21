@@ -335,3 +335,24 @@ a{color:var(--sea);text-underline-offset:3px}
 @media(max-width:370px){.logo h1{font-size:19px}#emblem{width:30px}.tools{gap:0}header{padding-inline:10px}#area .bar .search{flex-basis:100px}#area .bar select.selectData{max-width:118px}#area .legend{gap:6px}}
 
 .arabic{font-family:Georgia,"Times New Roman",serif;font-size:21px;text-align:left}#side .edition>div{flex:1}.dialog .edition{display:flex;gap:12px;align-items:center;margin-top:12px}.dialog .edition small{display:block}.dialog .edition>div{flex:1}.dialog .edition .ic{flex-shrink:0}
+@media (max-width:640px){
+  #area.list #tabletop .bar:has(#sender) {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:7px;
+  }
+  #area.list #tabletop .bar:has(#sender) .search {grid-column:1/-1}
+  #area.list #tabletop .bar:has(#sender) select {max-width:100%;width:100%}
+  #area.list #tabletop .bar input {font-size:16px}
+  #tbl th {white-space:normal;letter-spacing:.35px}
+  #tbl .langs {min-width:59px}
+  #tbl .pgref {width:48px}
+  #tbl td {overflow-wrap:anywhere}
+  #tbl .personcell {gap:6px}
+  #tbl .tnum {overflow-wrap:normal}
+  #tbl .end {white-space:normal}
+  #tbl .langs.end {white-space:nowrap}
+  #tbl .personcell b {overflow-wrap:anywhere}
+  #tbl .personcell + td {width:60px}
+  #tbl tr[data-profile] .end {width:90px}
+}
